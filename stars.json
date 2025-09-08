@@ -1,0 +1,1794 @@
+[
+  {
+    "name": "onlook-dev/onlook",
+    "description": "The Cursor for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your React App with AI",
+    "url": "https://github.com/onlook-dev/onlook",
+    "language": "TypeScript",
+    "stars": 22266,
+    "updated_at": "2025-09-02T06:48:33Z"
+  },
+  {
+    "name": "wshobson/agents",
+    "description": "A collection of production-ready subagents for Claude Code",
+    "url": "https://github.com/wshobson/agents",
+    "language": null,
+    "stars": 11252,
+    "updated_at": "2025-09-02T06:49:46Z"
+  },
+  {
+    "name": "Maciek-roboblog/Claude-Code-Usage-Monitor",
+    "description": "Real-time Claude Code usage monitor with predictions and warnings",
+    "url": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
+    "language": "Python",
+    "stars": 4808,
+    "updated_at": "2025-09-02T06:22:20Z"
+  },
+  {
+    "name": "eyaltoledano/claude-task-master",
+    "description": "An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.",
+    "url": "https://github.com/eyaltoledano/claude-task-master",
+    "language": "JavaScript",
+    "stars": 21456,
+    "updated_at": "2025-09-02T06:40:58Z"
+  },
+  {
+    "name": "zilliztech/claude-context",
+    "description": "Code search MCP for Claude Code. Make entire codebase the context for any coding agent.",
+    "url": "https://github.com/zilliztech/claude-context",
+    "language": "TypeScript",
+    "stars": 3229,
+    "updated_at": "2025-09-02T06:02:59Z"
+  },
+  {
+    "name": "jd-opensource/micro-app",
+    "description": "A simple, efficient and powerful micro front-end framework. 一款简约、高效、功能强大的微前端框架",
+    "url": "https://github.com/jd-opensource/micro-app",
+    "language": "CSS",
+    "stars": 6035,
+    "updated_at": "2025-09-01T07:31:15Z"
+  },
+  {
+    "name": "Pimzino/claude-code-spec-workflow",
+    "description": "Automated workflows for Claude Code. Features spec-driven development for new features (Requirements → Design → Tasks → Implementation) and streamlined bug fix workflow for quick issue resolution (Report → Analyze → Fix → Verify).",
+    "url": "https://github.com/Pimzino/claude-code-spec-workflow",
+    "language": "TypeScript",
+    "stars": 2254,
+    "updated_at": "2025-09-02T07:04:25Z"
+  },
+  {
+    "name": "cexll/myclaude",
+    "description": "Cladue Code AI Team Workflow Sub Agents",
+    "url": "https://github.com/cexll/myclaude",
+    "language": null,
+    "stars": 594,
+    "updated_at": "2025-09-02T06:28:40Z"
+  },
+  {
+    "name": "punkpeye/awesome-mcp-servers",
+    "description": "A collection of MCP servers.",
+    "url": "https://github.com/punkpeye/awesome-mcp-servers",
+    "language": null,
+    "stars": 68326,
+    "updated_at": "2025-09-02T06:29:46Z"
+  },
+  {
+    "name": "hesreallyhim/awesome-claude-code",
+    "description": "A curated list of awesome commands, files, and workflows for Claude Code",
+    "url": "https://github.com/hesreallyhim/awesome-claude-code",
+    "language": "Python",
+    "stars": 13079,
+    "updated_at": "2025-09-02T06:52:53Z"
+  },
+  {
+    "name": "siteboon/claudecodeui",
+    "description": "Use Claude Code or Cursor CLI on mobile and web with Claude Code UI. Claude Code UI free open source webui/GUI that helps you manage your Claude Code session and projects remotely",
+    "url": "https://github.com/siteboon/claudecodeui",
+    "language": "JavaScript",
+    "stars": 3720,
+    "updated_at": "2025-09-02T06:54:55Z"
+  },
+  {
+    "name": "AgentDeskAI/browser-tools-mcp",
+    "description": "Monitor browser logs directly from Cursor and other MCP compatible IDEs.",
+    "url": "https://github.com/AgentDeskAI/browser-tools-mcp",
+    "language": "JavaScript",
+    "stars": 6415,
+    "updated_at": "2025-09-02T06:11:44Z"
+  },
+  {
+    "name": "hangwin/mcp-chrome",
+    "description": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.",
+    "url": "https://github.com/hangwin/mcp-chrome",
+    "language": "TypeScript",
+    "stars": 7328,
+    "updated_at": "2025-09-02T06:47:08Z"
+  },
+  {
+    "name": "brennercruvinel/CCPlugins",
+    "description": "Best Claude Code framework that actually save time. Built by a dev tired of typing \"please act like a senior engineer\" in every conversation.",
+    "url": "https://github.com/brennercruvinel/CCPlugins",
+    "language": "Python",
+    "stars": 2163,
+    "updated_at": "2025-09-02T06:23:31Z"
+  },
+  {
+    "name": "mastra-ai/mastra",
+    "description": "The TypeScript AI agent framework. ⚡ Assistants, RAG, observability. Supports any LLM: GPT-4, Claude, Gemini, Llama.",
+    "url": "https://github.com/mastra-ai/mastra",
+    "language": "TypeScript",
+    "stars": 16227,
+    "updated_at": "2025-09-02T06:53:17Z"
+  },
+  {
+    "name": "vercel/ai",
+    "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
+    "url": "https://github.com/vercel/ai",
+    "language": "TypeScript",
+    "stars": 17304,
+    "updated_at": "2025-09-02T06:33:48Z"
+  },
+  {
+    "name": "browserable/browserable",
+    "description": "Open source and self-hostable browser automation library for AI agents",
+    "url": "https://github.com/browserable/browserable",
+    "language": "JavaScript",
+    "stars": 1024,
+    "updated_at": "2025-09-02T04:33:15Z"
+  },
+  {
+    "name": "firecrawl/open-lovable",
+    "description": "🔥 Clone and recreate any website as a modern React app in seconds",
+    "url": "https://github.com/firecrawl/open-lovable",
+    "language": "TypeScript",
+    "stars": 17240,
+    "updated_at": "2025-09-02T07:02:45Z"
+  },
+  {
+    "name": "zumerlab/snapdom",
+    "description": "snapDOM captures HTML elements to images with exceptional speed and accuracy.",
+    "url": "https://github.com/zumerlab/snapdom",
+    "language": "JavaScript",
+    "stars": 5827,
+    "updated_at": "2025-09-02T06:22:38Z"
+  },
+  {
+    "name": "fish2018/pansou",
+    "description": "PanSou是一款高性能的网盘资源搜索API服务，支持TG频道和插件搜索。系统设计以性能和可扩展性为核心，支持多频道多插件并发搜索、结果智能排序和网盘类型分类。docker集成前后端，一键启动，开箱即用。 https://so.252035.xyz/",
+    "url": "https://github.com/fish2018/pansou",
+    "language": "Go",
+    "stars": 4901,
+    "updated_at": "2025-09-02T06:46:34Z"
+  },
+  {
+    "name": "leigest519/ScreenCoder",
+    "description": "ScreenCoder — Turn any UI screenshot into clean, editable HTML/CSS with full control. Fast, accurate, and easy to customize.",
+    "url": "https://github.com/leigest519/ScreenCoder",
+    "language": "Python",
+    "stars": 2232,
+    "updated_at": "2025-09-02T07:05:54Z"
+  },
+  {
+    "name": "idosal/git-mcp",
+    "description": "Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP server for any GitHub project",
+    "url": "https://github.com/idosal/git-mcp",
+    "language": "TypeScript",
+    "stars": 5929,
+    "updated_at": "2025-09-02T06:47:55Z"
+  },
+  {
+    "name": "mack-a/v2ray-agent",
+    "description": "Xray、Tuic、hysteria2、sing-box 八合一一键脚本",
+    "url": "https://github.com/mack-a/v2ray-agent",
+    "language": "Shell",
+    "stars": 16615,
+    "updated_at": "2025-09-02T06:32:19Z"
+  },
+  {
+    "name": "sorrycc/awesome-code-agents",
+    "description": null,
+    "url": "https://github.com/sorrycc/awesome-code-agents",
+    "language": null,
+    "stars": 39,
+    "updated_at": "2025-08-28T04:18:57Z"
+  },
+  {
+    "name": "sligter/LandPPT",
+    "description": "一个基于LLM的演示文稿生成平台，能够自动将文档内容转换为专业的PPT演示文稿。平台支持多种AI模型，提供丰富的模板和样式选择，让用户能够创建高质量的演示文稿。",
+    "url": "https://github.com/sligter/LandPPT",
+    "language": "Python",
+    "stars": 977,
+    "updated_at": "2025-09-02T06:44:10Z"
+  },
+  {
+    "name": "sansan0/TrendRadar",
+    "description": "🎯 告别信息过载，只看真正关心的新闻 - 多平台热点聚合工具，一键监控今日头条、百度热搜、微博、抖音、知乎、B站等35个平台，智能关键词筛选，自动生成热点分析报告。支持企业微信、飞书、钉钉、Telegram推送，30秒网页部署，1分钟手机通知，无需编程基础。也支持docker私人部署⭐ 让算法为你服务，而非被算法绑架",
+    "url": "https://github.com/sansan0/TrendRadar",
+    "language": "Python",
+    "stars": 2568,
+    "updated_at": "2025-09-02T07:04:58Z"
+  },
+  {
+    "name": "law-chain-hot/websocket-devtools",
+    "description": "Complete WebSocket Traffic Control with advanced proxy, simulation, and blocking capabilities｜专业的WebSocket调试工具，提供监控、消息模拟和流量拦截等功能",
+    "url": "https://github.com/law-chain-hot/websocket-devtools",
+    "language": "JavaScript",
+    "stars": 516,
+    "updated_at": "2025-09-01T03:05:00Z"
+  },
+  {
+    "name": "sunshine0523/Aist",
+    "description": "GPT助手：让GPT来操作你的Android设备！GPT Assistant: Let GPT operate your Android device!",
+    "url": "https://github.com/sunshine0523/Aist",
+    "language": "Kotlin",
+    "stars": 120,
+    "updated_at": "2025-08-19T13:54:57Z"
+  },
+  {
+    "name": "schlagmichdoch/PairDrop",
+    "description": "PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.",
+    "url": "https://github.com/schlagmichdoch/PairDrop",
+    "language": "JavaScript",
+    "stars": 8512,
+    "updated_at": "2025-09-02T06:31:38Z"
+  },
+  {
+    "name": "tw93/Pake",
+    "description": "🤱🏻 Turn any webpage into a desktop app with Rust.  🤱🏻 利用 Rust 轻松构建轻量级多端桌面应用",
+    "url": "https://github.com/tw93/Pake",
+    "language": "JavaScript",
+    "stars": 41885,
+    "updated_at": "2025-09-02T04:38:55Z"
+  },
+  {
+    "name": "Sjj1024/PacBao",
+    "description": "Turn any webpage/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/Vue/React等项目构建为轻量级(小于5M)多端桌面应用和手机应用仅需几分钟. https://ppofficial.netlify.app",
+    "url": "https://github.com/Sjj1024/PacBao",
+    "language": "Rust",
+    "stars": 5795,
+    "updated_at": "2025-09-01T15:50:56Z"
+  },
+  {
+    "name": "MetaCubeX/ClashX.Meta",
+    "description": null,
+    "url": "https://github.com/MetaCubeX/ClashX.Meta",
+    "language": null,
+    "stars": 4139,
+    "updated_at": "2025-09-02T02:46:26Z"
+  },
+  {
+    "name": "cursor-project/prompt-manager",
+    "description": "Efficient management and quick access to AI Prompt templates for Cursor/VSCode",
+    "url": "https://github.com/cursor-project/prompt-manager",
+    "language": "TypeScript",
+    "stars": 211,
+    "updated_at": "2025-08-30T19:45:54Z"
+  },
+  {
+    "name": "KrishKrosh/TrackWeight",
+    "description": "Use your Mac trackpad as a weighing scale",
+    "url": "https://github.com/KrishKrosh/TrackWeight",
+    "language": "Swift",
+    "stars": 7181,
+    "updated_at": "2025-09-02T06:59:15Z"
+  },
+  {
+    "name": "haydenbleasel/ultracite",
+    "description": "The AI-ready formatter that helps you write and generate code faster.",
+    "url": "https://github.com/haydenbleasel/ultracite",
+    "language": "TypeScript",
+    "stars": 1837,
+    "updated_at": "2025-09-02T05:37:15Z"
+  },
+  {
+    "name": "jetlinks/jetlinks-ui-vue",
+    "description": "JetLinks  前端Vue版本",
+    "url": "https://github.com/jetlinks/jetlinks-ui-vue",
+    "language": "Vue",
+    "stars": 145,
+    "updated_at": "2025-08-19T02:24:18Z"
+  },
+  {
+    "name": "jetlinks/jetlinks-community",
+    "description": "JetLinks  基于Java,Spring Boot ,WebFlux,Netty,Vert.x,Reactor等开发, 是一个全响应式的企业级物联网平台。支持统一物模型管理,多种设备,多种厂家,统一管理。统一设备连接管理,多协议适配(TCP,MQTT,UDP,CoAP,HTTP等),屏蔽网络编程复杂性,灵活接入不同厂家不同协议等设备。实时数据处理,设备告警,消息通知,数据转发。地理位置,数据可视化等。能帮助你快速建立物联网相关业务系统。",
+    "url": "https://github.com/jetlinks/jetlinks-community",
+    "language": "Java",
+    "stars": 6135,
+    "updated_at": "2025-09-02T06:01:42Z"
+  },
+  {
+    "name": "thingsboard/thingsboard",
+    "description": "Open-source IoT Platform - Device management, data collection, processing and visualization.",
+    "url": "https://github.com/thingsboard/thingsboard",
+    "language": "Java",
+    "stars": 19637,
+    "updated_at": "2025-09-02T06:29:55Z"
+  },
+  {
+    "name": "NanmiCoder/MediaCrawler",
+    "description": "小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫",
+    "url": "https://github.com/NanmiCoder/MediaCrawler",
+    "language": "Python",
+    "stars": 36505,
+    "updated_at": "2025-09-02T07:04:29Z"
+  },
+  {
+    "name": "kstonekuan/simple-chromium-ai",
+    "description": "A lightweight TypeScript wrapper for Chrome's built-in AI Prompt API that trades flexibility for simplicity and type safety.",
+    "url": "https://github.com/kstonekuan/simple-chromium-ai",
+    "language": "TypeScript",
+    "stars": 228,
+    "updated_at": "2025-09-02T03:38:02Z"
+  },
+  {
+    "name": "ranuts/document",
+    "description": "Perform common file preview and editing via the web.",
+    "url": "https://github.com/ranuts/document",
+    "language": "HTML",
+    "stars": 765,
+    "updated_at": "2025-08-31T16:00:56Z"
+  },
+  {
+    "name": "ranuts/fileview",
+    "description": null,
+    "url": "https://github.com/ranuts/fileview",
+    "language": "TypeScript",
+    "stars": 20,
+    "updated_at": "2025-08-29T12:27:28Z"
+  },
+  {
+    "name": "BetaSu/big-react",
+    "description": "跟着我，从0实现React18",
+    "url": "https://github.com/BetaSu/big-react",
+    "language": "TypeScript",
+    "stars": 3871,
+    "updated_at": "2025-08-27T09:50:46Z"
+  },
+  {
+    "name": "TerriaJS/terriajs",
+    "description": "A library for building rich, web-based geospatial 2D & 3D data platforms.",
+    "url": "https://github.com/TerriaJS/terriajs",
+    "language": "TypeScript",
+    "stars": 1280,
+    "updated_at": "2025-08-29T22:15:10Z"
+  },
+  {
+    "name": "xiangechen/chili3d",
+    "description": "A web-based 3D CAD application for online model design and editing",
+    "url": "https://github.com/xiangechen/chili3d",
+    "language": "TypeScript",
+    "stars": 3811,
+    "updated_at": "2025-09-02T03:46:14Z"
+  },
+  {
+    "name": "chaitin/PandaWiki",
+    "description": "PandaWiki 是一款 AI 大模型驱动的开源知识库搭建系统，帮助你快速构建智能化的 产品文档、技术文档、FAQ、博客系统，借助大模型的力量为你提供 AI 创作、AI 问答、AI 搜索等能力。",
+    "url": "https://github.com/chaitin/PandaWiki",
+    "language": "TypeScript",
+    "stars": 5508,
+    "updated_at": "2025-09-02T07:02:34Z"
+  },
+  {
+    "name": "CopilotKit/CopilotKit",
+    "description": "React UI + elegant infrastructure for AI Copilots, AI chatbots, and in-app AI agents. The Agentic last-mile 🪁",
+    "url": "https://github.com/CopilotKit/CopilotKit",
+    "language": "TypeScript",
+    "stars": 22692,
+    "updated_at": "2025-09-02T06:08:51Z"
+  },
+  {
+    "name": "didi/dimina",
+    "description": "星河小程序 - 滴滴开源小程序 / Dimina MiniProgram - DiDi's Open-Source MiniProgram",
+    "url": "https://github.com/didi/dimina",
+    "language": "JavaScript",
+    "stars": 660,
+    "updated_at": "2025-09-02T04:13:32Z"
+  },
+  {
+    "name": "lucide-icons/lucide",
+    "description": "Beautiful & consistent icon toolkit made by the community. Open-source project and a fork of Feather Icons.",
+    "url": "https://github.com/lucide-icons/lucide",
+    "language": "TypeScript",
+    "stars": 18808,
+    "updated_at": "2025-09-02T06:17:39Z"
+  },
+  {
+    "name": "drawdb-io/drawdb",
+    "description": "Free, simple, and intuitive online database diagram editor and SQL generator.",
+    "url": "https://github.com/drawdb-io/drawdb",
+    "language": "JavaScript",
+    "stars": 32493,
+    "updated_at": "2025-09-02T07:04:28Z"
+  },
+  {
+    "name": "cyberagiinc/DevDocs",
+    "description": "Completely free, private, UI based Tech Documentation MCP server. Designed for coders and software developers in mind. Easily integrate into Cursor, Windsurf, Cline, Roo Code, Claude Desktop App ",
+    "url": "https://github.com/cyberagiinc/DevDocs",
+    "language": "TypeScript",
+    "stars": 1876,
+    "updated_at": "2025-09-02T02:28:21Z"
+  },
+  {
+    "name": "codebdy/dingflow",
+    "description": "React 仿钉钉审批流、工作流",
+    "url": "https://github.com/codebdy/dingflow",
+    "language": "TypeScript",
+    "stars": 194,
+    "updated_at": "2025-08-07T12:29:16Z"
+  },
+  {
+    "name": "heroui-inc/heroui",
+    "description": "🚀 Beautiful, fast and modern React UI library. (Previously NextUI)",
+    "url": "https://github.com/heroui-inc/heroui",
+    "language": "TypeScript",
+    "stars": 25372,
+    "updated_at": "2025-09-02T01:09:28Z"
+  },
+  {
+    "name": "antfu/node-modules-inspector",
+    "description": "Interactive UI for local node modules inspection",
+    "url": "https://github.com/antfu/node-modules-inspector",
+    "language": "Vue",
+    "stars": 2480,
+    "updated_at": "2025-09-02T06:38:38Z"
+  },
+  {
+    "name": "bytedance/flowgram.ai",
+    "description": "FlowGram is a node-based flow building engine that helps developers quickly create workflows in either fixed layout or free connection layout modes",
+    "url": "https://github.com/bytedance/flowgram.ai",
+    "language": "TypeScript",
+    "stars": 6631,
+    "updated_at": "2025-09-02T07:04:55Z"
+  },
+  {
+    "name": "floating-ui/floating-ui",
+    "description": "A JavaScript library to position floating elements and create interactions for them.",
+    "url": "https://github.com/floating-ui/floating-ui",
+    "language": "TypeScript",
+    "stars": 31700,
+    "updated_at": "2025-09-02T06:07:49Z"
+  },
+  {
+    "name": "opentiny/tiny-editor",
+    "description": "TinyEditor is a rich text editor based on Quill 2.0, which extends rich modules and formats on the basis of Quill. It is powerful and out-of-the-box. TinyEditor 是一个基于 Quill 2.0 的富文本编辑器，在 Quill 基础上扩展了丰富的模块和格式，功能强大、开箱即用。",
+    "url": "https://github.com/opentiny/tiny-editor",
+    "language": "TypeScript",
+    "stars": 391,
+    "updated_at": "2025-08-30T02:50:20Z"
+  },
+  {
+    "name": "depcheck/depcheck",
+    "description": "Check your npm module for unused dependencies",
+    "url": "https://github.com/depcheck/depcheck",
+    "language": "JavaScript",
+    "stars": 4924,
+    "updated_at": "2025-08-27T13:21:43Z"
+  },
+  {
+    "name": "dbeaver/dbeaver",
+    "description": "Free universal database tool and SQL client",
+    "url": "https://github.com/dbeaver/dbeaver",
+    "language": "Java",
+    "stars": 45107,
+    "updated_at": "2025-09-02T06:55:04Z"
+  },
+  {
+    "name": "alibaba/bifrostui",
+    "description": "一款简洁灵活的跨端组件库。",
+    "url": "https://github.com/alibaba/bifrostui",
+    "language": "TypeScript",
+    "stars": 147,
+    "updated_at": "2025-08-29T06:28:47Z"
+  },
+  {
+    "name": "AnswerDotAI/llms-txt",
+    "description": "The /llms.txt file, helping language models use your website",
+    "url": "https://github.com/AnswerDotAI/llms-txt",
+    "language": "Jupyter Notebook",
+    "stars": 1771,
+    "updated_at": "2025-09-01T18:05:59Z"
+  },
+  {
+    "name": "datalab-to/marker",
+    "description": "Convert PDF to markdown + JSON quickly with high accuracy",
+    "url": "https://github.com/datalab-to/marker",
+    "language": "Python",
+    "stars": 28341,
+    "updated_at": "2025-09-02T07:04:05Z"
+  },
+  {
+    "name": "cline/cline",
+    "description": "Autonomous coding agent right in your IDE, capable of creating/editing files, executing commands, using the browser, and more with your permission every step of the way.",
+    "url": "https://github.com/cline/cline",
+    "language": "TypeScript",
+    "stars": 49992,
+    "updated_at": "2025-09-02T06:19:37Z"
+  },
+  {
+    "name": "FlowiseAI/Flowise",
+    "description": "Build AI Agents, Visually",
+    "url": "https://github.com/FlowiseAI/Flowise",
+    "language": "TypeScript",
+    "stars": 43215,
+    "updated_at": "2025-09-02T06:38:09Z"
+  },
+  {
+    "name": "microsoft/markitdown",
+    "description": "Python tool for converting files and office documents to Markdown.",
+    "url": "https://github.com/microsoft/markitdown",
+    "language": "Python",
+    "stars": 72609,
+    "updated_at": "2025-09-02T07:04:18Z"
+  },
+  {
+    "name": "opendatalab/MinerU",
+    "description": "A high-quality tool for convert PDF to Markdown and JSON.一站式开源高质量数据提取工具，将PDF转换成Markdown和JSON格式。",
+    "url": "https://github.com/opendatalab/MinerU",
+    "language": "Python",
+    "stars": 42958,
+    "updated_at": "2025-09-02T06:56:42Z"
+  },
+  {
+    "name": "yuaotian/go-cursor-help",
+    "description": "解决Cursor在免费订阅期间出现以下提示的问题:  Your request has been blocked as our system has detected suspicious activity / You've reached your trial request limit.  /  Too many free trial accounts used on this machine.",
+    "url": "https://github.com/yuaotian/go-cursor-help",
+    "language": "Shell",
+    "stars": 24439,
+    "updated_at": "2025-09-02T05:30:22Z"
+  },
+  {
+    "name": "GLips/Figma-Context-MCP",
+    "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
+    "url": "https://github.com/GLips/Figma-Context-MCP",
+    "language": "TypeScript",
+    "stars": 10402,
+    "updated_at": "2025-09-02T06:49:18Z"
+  },
+  {
+    "name": "Anjok07/ultimatevocalremovergui",
+    "description": " GUI for a Vocal Remover that uses Deep Neural Networks.",
+    "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+    "language": "Python",
+    "stars": 21698,
+    "updated_at": "2025-09-02T06:39:24Z"
+  },
+  {
+    "name": "modelcontextprotocol/inspector",
+    "description": "Visual testing tool for MCP servers",
+    "url": "https://github.com/modelcontextprotocol/inspector",
+    "language": "TypeScript",
+    "stars": 6066,
+    "updated_at": "2025-09-02T05:09:32Z"
+  },
+  {
+    "name": "DavidHDev/react-bits",
+    "description": "An open source collection of animated, interactive & fully customizable React components for building memorable websites.",
+    "url": "https://github.com/DavidHDev/react-bits",
+    "language": "JavaScript",
+    "stars": 23304,
+    "updated_at": "2025-09-02T06:19:37Z"
+  },
+  {
+    "name": "daijinhai/StayFocused",
+    "description": null,
+    "url": "https://github.com/daijinhai/StayFocused",
+    "language": "TypeScript",
+    "stars": 249,
+    "updated_at": "2025-07-22T15:44:28Z"
+  },
+  {
+    "name": "leaperone/MultiPost-Extension",
+    "description": "A browser extension that helps users publish content to multiple social media platforms with one click.",
+    "url": "https://github.com/leaperone/MultiPost-Extension",
+    "language": "TypeScript",
+    "stars": 1856,
+    "updated_at": "2025-09-01T09:08:48Z"
+  },
+  {
+    "name": "mozilla/readability",
+    "description": "A standalone version of the readability lib",
+    "url": "https://github.com/mozilla/readability",
+    "language": "JavaScript",
+    "stars": 10380,
+    "updated_at": "2025-09-02T01:47:42Z"
+  },
+  {
+    "name": "DoneDeal0/superdiff",
+    "description": "Superdiff provides a complete and readable diff for both arrays and objects. Plus, it supports stream and file inputs for handling large datasets efficiently, is battle-tested, has zero dependencies, and is super fast. ",
+    "url": "https://github.com/DoneDeal0/superdiff",
+    "language": "TypeScript",
+    "stars": 919,
+    "updated_at": "2025-08-18T23:07:55Z"
+  },
+  {
+    "name": "bestK/cursor-fake-machine",
+    "description": null,
+    "url": "https://github.com/bestK/cursor-fake-machine",
+    "language": "JavaScript",
+    "stars": 2717,
+    "updated_at": "2025-09-01T06:07:50Z"
+  },
+  {
+    "name": "tremorlabs/tremor",
+    "description": "Copy & Paste React components to build modern web applications. ",
+    "url": "https://github.com/tremorlabs/tremor",
+    "language": "TypeScript",
+    "stars": 2931,
+    "updated_at": "2025-09-01T13:28:28Z"
+  },
+  {
+    "name": "continuedev/continue",
+    "description": "⏩ Ship faster with Continuous AI. Build and run custom agents across your IDE, terminal, and CI",
+    "url": "https://github.com/continuedev/continue",
+    "language": "TypeScript",
+    "stars": 28694,
+    "updated_at": "2025-09-02T06:59:07Z"
+  },
+  {
+    "name": "barbajs/barba",
+    "description": "Create badass, fluid and smooth transitions between your website’s pages",
+    "url": "https://github.com/barbajs/barba",
+    "language": "TypeScript",
+    "stars": 12660,
+    "updated_at": "2025-09-02T07:05:16Z"
+  },
+  {
+    "name": "mufeedvh/code2prompt",
+    "description": "A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting.",
+    "url": "https://github.com/mufeedvh/code2prompt",
+    "language": "MDX",
+    "stars": 6447,
+    "updated_at": "2025-09-02T03:23:02Z"
+  },
+  {
+    "name": "umodoc/editor",
+    "description": "Umo Editor is an open-source document editor, based on Vue3 and Tiptap.",
+    "url": "https://github.com/umodoc/editor",
+    "language": "Vue",
+    "stars": 1110,
+    "updated_at": "2025-09-02T02:06:12Z"
+  },
+  {
+    "name": "thomas-pedersen/cursor-chat-browser",
+    "description": "A web application for browsing and managing chat histories from the Cursor editor's AI chat feature. View, search, and export your AI conversations in various formats.",
+    "url": "https://github.com/thomas-pedersen/cursor-chat-browser",
+    "language": "TypeScript",
+    "stars": 447,
+    "updated_at": "2025-09-02T00:25:29Z"
+  },
+  {
+    "name": "toeverything/AFFiNE",
+    "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
+    "url": "https://github.com/toeverything/AFFiNE",
+    "language": "TypeScript",
+    "stars": 54714,
+    "updated_at": "2025-09-02T06:39:28Z"
+  },
+  {
+    "name": "saadeghi/daisyui",
+    "description": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
+    "url": "https://github.com/saadeghi/daisyui",
+    "language": "Svelte",
+    "stars": 38495,
+    "updated_at": "2025-09-02T06:59:18Z"
+  },
+  {
+    "name": "richards199999/Thinking-Claude",
+    "description": "Let your Claude able to think",
+    "url": "https://github.com/richards199999/Thinking-Claude",
+    "language": "TypeScript",
+    "stars": 15505,
+    "updated_at": "2025-09-01T06:53:41Z"
+  },
+  {
+    "name": "1Panel-dev/MaxKB",
+    "description": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  MaxKB 是强大易用的开源企业级智能体平台。",
+    "url": "https://github.com/1Panel-dev/MaxKB",
+    "language": "Python",
+    "stars": 17882,
+    "updated_at": "2025-09-02T07:04:08Z"
+  },
+  {
+    "name": "DeepLifeStudio/DeepSeekAI",
+    "description": "Browser extension for invoking the DeepSeek AI large model.",
+    "url": "https://github.com/DeepLifeStudio/DeepSeekAI",
+    "language": "JavaScript",
+    "stars": 397,
+    "updated_at": "2025-09-01T06:52:55Z"
+  },
+  {
+    "name": "pqoqubbw/icons",
+    "description": "beautifully crafted animated icons",
+    "url": "https://github.com/pqoqubbw/icons",
+    "language": "TypeScript",
+    "stars": 5248,
+    "updated_at": "2025-09-01T18:14:54Z"
+  },
+  {
+    "name": "weaviate/Verba",
+    "description": "Retrieval Augmented Generation (RAG) chatbot powered by Weaviate",
+    "url": "https://github.com/weaviate/Verba",
+    "language": "Python",
+    "stars": 7285,
+    "updated_at": "2025-09-01T12:01:54Z"
+  },
+  {
+    "name": "infiniflow/ragflow",
+    "description": "RAGFlow is the leading open-source RAG engine, converging cutting-edge RAG with Agent capabilities to build the superior context layer for LLMs.",
+    "url": "https://github.com/infiniflow/ragflow",
+    "language": "TypeScript",
+    "stars": 63477,
+    "updated_at": "2025-09-02T06:59:37Z"
+  },
+  {
+    "name": "QuivrHQ/quivr",
+    "description": "Opiniated RAG for integrating GenAI in your apps 🧠   Focus on your product rather than the RAG. Easy integration in existing products with customisation!  Any LLM: GPT4, Groq, Llama. Any Vectorstore: PGVector, Faiss. Any Files. Anyway you want. ",
+    "url": "https://github.com/QuivrHQ/quivr",
+    "language": "Python",
+    "stars": 38372,
+    "updated_at": "2025-09-02T05:42:50Z"
+  },
+  {
+    "name": "serafimcloud/21st",
+    "description": "npm for design engineers: largest marketplace of shadcn/ui-based React Tailwind components, blocks and hooks",
+    "url": "https://github.com/serafimcloud/21st",
+    "language": "TypeScript",
+    "stars": 4805,
+    "updated_at": "2025-09-02T06:12:21Z"
+  },
+  {
+    "name": "ionic-team/capacitor",
+    "description": "Build cross-platform Native Progressive Web Apps for iOS, Android, and the Web ⚡️",
+    "url": "https://github.com/ionic-team/capacitor",
+    "language": "TypeScript",
+    "stars": 13888,
+    "updated_at": "2025-09-02T06:45:13Z"
+  },
+  {
+    "name": "PatrickJS/awesome-cursorrules",
+    "description": "📄  Configuration files that enhance Cursor AI editor experience with custom rules and behaviors",
+    "url": "https://github.com/PatrickJS/awesome-cursorrules",
+    "language": "MDX",
+    "stars": 33338,
+    "updated_at": "2025-09-02T06:00:50Z"
+  },
+  {
+    "name": "wasabeef/awesome-android-ui",
+    "description": "A curated list of awesome Android UI/UX libraries",
+    "url": "https://github.com/wasabeef/awesome-android-ui",
+    "language": null,
+    "stars": 53590,
+    "updated_at": "2025-09-02T03:17:19Z"
+  },
+  {
+    "name": "excalidraw/excalidraw",
+    "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
+    "url": "https://github.com/excalidraw/excalidraw",
+    "language": "TypeScript",
+    "stars": 106337,
+    "updated_at": "2025-09-02T06:26:29Z"
+  },
+  {
+    "name": "noBaldAaa/find-job",
+    "description": "自动投简历助手，一键运行，完全免费",
+    "url": "https://github.com/noBaldAaa/find-job",
+    "language": "JavaScript",
+    "stars": 294,
+    "updated_at": "2025-09-01T06:53:05Z"
+  },
+  {
+    "name": "aidenybai/react-scan",
+    "description": "Scan for React performance issues and eliminate slow renders in your app",
+    "url": "https://github.com/aidenybai/react-scan",
+    "language": "TypeScript",
+    "stars": 19255,
+    "updated_at": "2025-09-02T03:25:12Z"
+  },
+  {
+    "name": "ihmily/DouyinLiveRecorder",
+    "description": "可循环值守和多人录制的直播录制软件，支持抖音、TikTok、Youtube、快手、虎牙、斗鱼、B站、小红书、pandatv、sooplive、flextv、popkontv、twitcasting、winktv、百度、微博、酷狗、17Live、Twitch、Acfun、CHZZK、shopee等40+平台直播录制",
+    "url": "https://github.com/ihmily/DouyinLiveRecorder",
+    "language": "Python",
+    "stars": 7954,
+    "updated_at": "2025-09-02T06:50:06Z"
+  },
+  {
+    "name": "github/gh-copilot",
+    "description": "Ask for assistance right in your terminal.",
+    "url": "https://github.com/github/gh-copilot",
+    "language": null,
+    "stars": 1079,
+    "updated_at": "2025-08-31T16:51:33Z"
+  },
+  {
+    "name": "Bistutu/GoMusic",
+    "description": "迁移网易云/汽水/QQ音乐歌单至 Apple/Youtube/Spotify Music",
+    "url": "https://github.com/Bistutu/GoMusic",
+    "language": "Go",
+    "stars": 1510,
+    "updated_at": "2025-09-02T01:14:45Z"
+  },
+  {
+    "name": "komodojp/tinyld",
+    "description": "Simple and Performant Language detection library for NodeJS",
+    "url": "https://github.com/komodojp/tinyld",
+    "language": "TypeScript",
+    "stars": 442,
+    "updated_at": "2025-08-27T20:27:38Z"
+  },
+  {
+    "name": "biomejs/biome",
+    "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
+    "url": "https://github.com/biomejs/biome",
+    "language": "Rust",
+    "stars": 20822,
+    "updated_at": "2025-09-02T06:54:58Z"
+  },
+  {
+    "name": "didi/LogicFlow",
+    "description": "A flow chart editing framework focus on business customization.  专注于业务自定义的流程图编辑框架，支持实现脑图、ER图、UML、工作流等各种图编辑场景。",
+    "url": "https://github.com/didi/LogicFlow",
+    "language": "TypeScript",
+    "stars": 10489,
+    "updated_at": "2025-09-02T03:59:37Z"
+  },
+  {
+    "name": "hsg4ok/LowcodeEngine-AntDesignPro",
+    "description": "阿里巴巴开源的低代码引擎(Lowcode-Engine)与Ant Design Pro整合Demo",
+    "url": "https://github.com/hsg4ok/LowcodeEngine-AntDesignPro",
+    "language": "TypeScript",
+    "stars": 97,
+    "updated_at": "2025-08-29T05:26:25Z"
+  },
+  {
+    "name": "codebdy/rxdrag",
+    "description": "Design anything based on HTML, 可视化编辑， 带逻辑引擎的低代码前端。",
+    "url": "https://github.com/codebdy/rxdrag",
+    "language": "TypeScript",
+    "stars": 3760,
+    "updated_at": "2025-08-29T07:14:59Z"
+  },
+  {
+    "name": "docusealco/docuseal",
+    "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
+    "url": "https://github.com/docusealco/docuseal",
+    "language": "Ruby",
+    "stars": 9726,
+    "updated_at": "2025-09-02T04:38:13Z"
+  },
+  {
+    "name": "nhn/tui.image-editor",
+    "description": "🍞🎨 Full-featured photo image editor using canvas. It is really easy, and it comes with great filters.",
+    "url": "https://github.com/nhn/tui.image-editor",
+    "language": "JavaScript",
+    "stars": 7423,
+    "updated_at": "2025-09-01T16:21:36Z"
+  },
+  {
+    "name": "krahets/hello-algo",
+    "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 代码。简体版和繁体版同步更新，English version in translation",
+    "url": "https://github.com/krahets/hello-algo",
+    "language": "Java",
+    "stars": 115993,
+    "updated_at": "2025-09-02T05:55:03Z"
+  },
+  {
+    "name": "pmndrs/leva",
+    "description": "🌋 React-first components GUI",
+    "url": "https://github.com/pmndrs/leva",
+    "language": "TypeScript",
+    "stars": 5518,
+    "updated_at": "2025-09-02T06:35:59Z"
+  },
+  {
+    "name": "521xueweihan/GitHub520",
+    "description": ":kissing_heart: 让你“爱”上 GitHub，解决访问时图裂、加载慢的问题。（无需安装）",
+    "url": "https://github.com/521xueweihan/GitHub520",
+    "language": "Python",
+    "stars": 26699,
+    "updated_at": "2025-09-02T06:09:47Z"
+  },
+  {
+    "name": "formkit/auto-animate",
+    "description": "A zero-config, drop-in animation utility that adds smooth transitions to your web app. You can use it with React, Vue, or any other JavaScript application.",
+    "url": "https://github.com/formkit/auto-animate",
+    "language": "HTML",
+    "stars": 13534,
+    "updated_at": "2025-09-01T22:01:03Z"
+  },
+  {
+    "name": "langchain-ai/langchain",
+    "description": "🦜🔗 Build context-aware reasoning applications 🦜🔗",
+    "url": "https://github.com/langchain-ai/langchain",
+    "language": "Jupyter Notebook",
+    "stars": 114621,
+    "updated_at": "2025-09-02T07:04:27Z"
+  },
+  {
+    "name": "leaferjs/leafer-ui",
+    "description": "好用的 Canvas 引擎。Easy-to-Use Canvas Engine. ",
+    "url": "https://github.com/leaferjs/leafer-ui",
+    "language": "TypeScript",
+    "stars": 3240,
+    "updated_at": "2025-09-02T00:19:35Z"
+  },
+  {
+    "name": "aaamoon/react1s",
+    "description": "Click React components in browser to instantly open the source in Editor",
+    "url": "https://github.com/aaamoon/react1s",
+    "language": "TypeScript",
+    "stars": 226,
+    "updated_at": "2025-08-27T12:32:25Z"
+  },
+  {
+    "name": "palxiao/poster-design",
+    "description": "迅排设计 - 美观且功能强大的图片编辑器、在线海报设计，仿稿定设计，适用于多种场景：海报生成、电商产品图、文章长图、视频/公众号封面等。A beautiful online image designer, suitable for various scenarios like generate posters, making design easier!",
+    "url": "https://github.com/palxiao/poster-design",
+    "language": "Vue",
+    "stars": 4474,
+    "updated_at": "2025-09-02T02:55:19Z"
+  },
+  {
+    "name": "photopea/photopea",
+    "description": "Photopea is online image editor",
+    "url": "https://github.com/photopea/photopea",
+    "language": null,
+    "stars": 7909,
+    "updated_at": "2025-09-02T05:40:56Z"
+  },
+  {
+    "name": "labmlai/annotated_deep_learning_paper_implementations",
+    "description": "🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformers (original, xl, switch, feedback, vit, ...), optimizers (adam, adabelief, sophia, ...), gans(cyclegan, stylegan2, ...), 🎮 reinforcement learning (ppo, dqn), capsnet, distillation, ... 🧠",
+    "url": "https://github.com/labmlai/annotated_deep_learning_paper_implementations",
+    "language": "Python",
+    "stars": 62962,
+    "updated_at": "2025-09-02T06:03:53Z"
+  },
+  {
+    "name": "AUTOMATIC1111/stable-diffusion-webui",
+    "description": "Stable Diffusion web UI",
+    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "language": "Python",
+    "stars": 156083,
+    "updated_at": "2025-09-02T06:56:29Z"
+  },
+  {
+    "name": "uiwjs/react-amap",
+    "description": "基于 React 封装的高德地图组件，帮助你轻松的接入地图到 React 项目中。",
+    "url": "https://github.com/uiwjs/react-amap",
+    "language": "TypeScript",
+    "stars": 473,
+    "updated_at": "2025-08-26T09:24:20Z"
+  },
+  {
+    "name": "xiaopujun/light-chaser",
+    "description": "light chaser is a lightweight data visualization designer tool",
+    "url": "https://github.com/xiaopujun/light-chaser",
+    "language": "TypeScript",
+    "stars": 832,
+    "updated_at": "2025-09-01T05:48:23Z"
+  },
+  {
+    "name": "TabbyML/tabby",
+    "description": "Self-hosted AI coding assistant",
+    "url": "https://github.com/TabbyML/tabby",
+    "language": "Rust",
+    "stars": 32020,
+    "updated_at": "2025-09-02T05:52:41Z"
+  },
+  {
+    "name": "wangrongding/prm-cli",
+    "description": "🧩 快速切换包管理工具的镜像源。(Quickly switch the registry of the package management tool.)",
+    "url": "https://github.com/wangrongding/prm-cli",
+    "language": "TypeScript",
+    "stars": 119,
+    "updated_at": "2025-08-19T07:54:09Z"
+  },
+  {
+    "name": "highlight/highlight",
+    "description": "highlight.io: The open source, full-stack monitoring platform. Error monitoring, session replay, logging, distributed tracing, and more.",
+    "url": "https://github.com/highlight/highlight",
+    "language": "TypeScript",
+    "stars": 8641,
+    "updated_at": "2025-09-02T04:41:30Z"
+  },
+  {
+    "name": "zh-lx/code-inspector",
+    "description": "🚀 Click the dom to open your IDE and position the cursor at dom's source code location! 点击页面 dom 来打开 IDE 并将光标自动定位到源代码位置!",
+    "url": "https://github.com/zh-lx/code-inspector",
+    "language": "TypeScript",
+    "stars": 2519,
+    "updated_at": "2025-09-01T17:17:18Z"
+  },
+  {
+    "name": "pahen/madge",
+    "description": "Create graphs from your CommonJS, AMD or ES6 module dependencies",
+    "url": "https://github.com/pahen/madge",
+    "language": "JavaScript",
+    "stars": 9707,
+    "updated_at": "2025-09-02T05:57:21Z"
+  },
+  {
+    "name": "XingangPan/DragGAN",
+    "description": "Official Code for DragGAN (SIGGRAPH 2023)",
+    "url": "https://github.com/XingangPan/DragGAN",
+    "language": "Python",
+    "stars": 35907,
+    "updated_at": "2025-09-02T03:58:41Z"
+  },
+  {
+    "name": "PlexPt/awesome-chatgpt-prompts-zh",
+    "description": "ChatGPT 中文调教指南。各种场景使用指南。学习怎么让它听你的话。",
+    "url": "https://github.com/PlexPt/awesome-chatgpt-prompts-zh",
+    "language": null,
+    "stars": 56063,
+    "updated_at": "2025-09-02T06:43:16Z"
+  },
+  {
+    "name": "sindresorhus/awesome-chatgpt",
+    "description": "🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI",
+    "url": "https://github.com/sindresorhus/awesome-chatgpt",
+    "language": null,
+    "stars": 5824,
+    "updated_at": "2025-09-02T03:35:51Z"
+  },
+  {
+    "name": "gkamradt/langchain-tutorials",
+    "description": "Overview and tutorial of the LangChain Library",
+    "url": "https://github.com/gkamradt/langchain-tutorials",
+    "language": "Jupyter Notebook",
+    "stars": 7226,
+    "updated_at": "2025-09-01T17:01:26Z"
+  },
+  {
+    "name": "withastro/astro",
+    "description": "The web framework for content-driven websites. ⭐️ Star to support our work!",
+    "url": "https://github.com/withastro/astro",
+    "language": "TypeScript",
+    "stars": 53128,
+    "updated_at": "2025-09-02T07:07:42Z"
+  },
+  {
+    "name": "QwikDev/qwik",
+    "description": "Instant-loading web apps, without effort",
+    "url": "https://github.com/QwikDev/qwik",
+    "language": "TypeScript",
+    "stars": 21607,
+    "updated_at": "2025-09-02T06:24:57Z"
+  },
+  {
+    "name": "ikuaitu/vue-fabric-editor",
+    "description": "快图设计-基于fabric.js和Vue的开源图片编辑器，可自定义字体、素材、设计模板。fabric.js and Vue based image editor, can customize fonts, materials, design templates.",
+    "url": "https://github.com/ikuaitu/vue-fabric-editor",
+    "language": "Vue",
+    "stars": 7103,
+    "updated_at": "2025-09-02T06:04:01Z"
+  },
+  {
+    "name": "food-billboard/create-chart",
+    "description": "基于Echarts的可视化数据大屏设计器（包含设计、预览、分享等全部流程）",
+    "url": "https://github.com/food-billboard/create-chart",
+    "language": "TypeScript",
+    "stars": 643,
+    "updated_at": "2025-08-21T06:37:40Z"
+  },
+  {
+    "name": "LeaVerou/rety",
+    "description": "Record typing on one or more editors and replay it at will, to simulate live coding",
+    "url": "https://github.com/LeaVerou/rety",
+    "language": "JavaScript",
+    "stars": 396,
+    "updated_at": "2025-05-30T16:27:04Z"
+  },
+  {
+    "name": "Vision-CAIR/MiniGPT-4",
+    "description": "Open-sourced codes for MiniGPT-4 and MiniGPT-v2 (https://minigpt-4.github.io, https://minigpt-v2.github.io/)",
+    "url": "https://github.com/Vision-CAIR/MiniGPT-4",
+    "language": "Python",
+    "stars": 25733,
+    "updated_at": "2025-09-02T03:56:24Z"
+  },
+  {
+    "name": "ChatGPTNextWeb/NextChat",
+    "description": "✨ Light and Fast AI Assistant. Support: Web | iOS | MacOS | Android |  Linux | Windows",
+    "url": "https://github.com/ChatGPTNextWeb/NextChat",
+    "language": "TypeScript",
+    "stars": 85704,
+    "updated_at": "2025-09-02T05:50:27Z"
+  },
+  {
+    "name": "blueagler/DeepL-Helper",
+    "description": "Bypass 5,000 characters, Remove edit restriction, Use DeepL Pro Account Cookies/DeepL Api Free Token to translate, Unlock Formal/informal tone, Randomize fingerprint",
+    "url": "https://github.com/blueagler/DeepL-Helper",
+    "language": "JavaScript",
+    "stars": 2119,
+    "updated_at": "2025-09-01T08:57:46Z"
+  },
+  {
+    "name": "farm-fe/farm",
+    "description": "Extremely fast Vite-compatible web build tool written in Rust",
+    "url": "https://github.com/farm-fe/farm",
+    "language": "Rust",
+    "stars": 5453,
+    "updated_at": "2025-09-01T18:03:33Z"
+  },
+  {
+    "name": "f/awesome-chatgpt-prompts",
+    "description": "This repo includes ChatGPT prompt curation to use ChatGPT and other LLM tools better.",
+    "url": "https://github.com/f/awesome-chatgpt-prompts",
+    "language": "JavaScript",
+    "stars": 133488,
+    "updated_at": "2025-09-02T07:04:36Z"
+  },
+  {
+    "name": "dair-ai/Prompt-Engineering-Guide",
+    "description": "🐙 Guides, papers, lecture, notebooks and resources for prompt engineering",
+    "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+    "language": "MDX",
+    "stars": 61387,
+    "updated_at": "2025-09-02T06:11:59Z"
+  },
+  {
+    "name": "windicss/windicss",
+    "description": "Next generation utility-first CSS framework.",
+    "url": "https://github.com/windicss/windicss",
+    "language": "TypeScript",
+    "stars": 6543,
+    "updated_at": "2025-09-01T05:38:45Z"
+  },
+  {
+    "name": "tremorlabs/tremor-npm",
+    "description": "React components to build charts and dashboards",
+    "url": "https://github.com/tremorlabs/tremor-npm",
+    "language": "TypeScript",
+    "stars": 16439,
+    "updated_at": "2025-09-02T05:07:08Z"
+  },
+  {
+    "name": "halo-dev/halo",
+    "description": "强大易用的开源建站工具。",
+    "url": "https://github.com/halo-dev/halo",
+    "language": "Java",
+    "stars": 36786,
+    "updated_at": "2025-09-02T07:03:05Z"
+  },
+  {
+    "name": "GoogleChromeLabs/quicklink",
+    "description": "⚡️Faster subsequent page-loads by prefetching in-viewport links during idle time",
+    "url": "https://github.com/GoogleChromeLabs/quicklink",
+    "language": "JavaScript",
+    "stars": 11159,
+    "updated_at": "2025-08-31T21:03:10Z"
+  },
+  {
+    "name": "fastgh/fgit",
+    "description": "加速100～3000倍的github.com",
+    "url": "https://github.com/fastgh/fgit",
+    "language": "Go",
+    "stars": 364,
+    "updated_at": "2025-08-31T11:38:17Z"
+  },
+  {
+    "name": "jwaterwater/uni-nutui",
+    "description": "nutui for uni-app",
+    "url": "https://github.com/jwaterwater/uni-nutui",
+    "language": "Vue",
+    "stars": 123,
+    "updated_at": "2024-05-18T09:44:30Z"
+  },
+  {
+    "name": "c0re100/qBittorrent-Enhanced-Edition",
+    "description": "[Unofficial] qBittorrent Enhanced, based on qBittorrent",
+    "url": "https://github.com/c0re100/qBittorrent-Enhanced-Edition",
+    "language": "C++",
+    "stars": 23650,
+    "updated_at": "2025-09-02T06:40:41Z"
+  },
+  {
+    "name": "google/transmat",
+    "description": "Share data beyond the browser boundaries. Enable users to transfer data to external apps, and open your webapp to receive external data.",
+    "url": "https://github.com/google/transmat",
+    "language": "TypeScript",
+    "stars": 506,
+    "updated_at": "2025-06-13T17:50:17Z"
+  },
+  {
+    "name": "ErKeLost/create-vite-app",
+    "description": "🍰🍰 VIte-CLI resolve Vite create starter template  No need to configure vite scaffolding templates quickly build vite4.x development templates highly customized Vue3.x React 18 Vite5.x ",
+    "url": "https://github.com/ErKeLost/create-vite-app",
+    "language": "TypeScript",
+    "stars": 245,
+    "updated_at": "2025-08-05T06:34:15Z"
+  },
+  {
+    "name": "keycastr/keycastr",
+    "description": "KeyCastr, an open-source keystroke visualizer",
+    "url": "https://github.com/keycastr/keycastr",
+    "language": "Objective-C",
+    "stars": 14080,
+    "updated_at": "2025-09-02T05:24:54Z"
+  },
+  {
+    "name": "rome/tools",
+    "description": "Unified developer tools for JavaScript, TypeScript, and the web",
+    "url": "https://github.com/rome/tools",
+    "language": "Rust",
+    "stars": 23592,
+    "updated_at": "2025-09-01T16:22:14Z"
+  },
+  {
+    "name": "shadowsocks/ShadowsocksX-NG",
+    "description": "Next Generation of ShadowsocksX",
+    "url": "https://github.com/shadowsocks/ShadowsocksX-NG",
+    "language": "Swift",
+    "stars": 32830,
+    "updated_at": "2025-09-02T03:49:16Z"
+  },
+  {
+    "name": "hellof2e/quark-design",
+    "description": "Browser-native component library, framework-agnostic, base on web components.(企业级 H5 UI 组件库，无框架，即插即用。)",
+    "url": "https://github.com/hellof2e/quark-design",
+    "language": "TypeScript",
+    "stars": 1940,
+    "updated_at": "2025-08-28T11:18:00Z"
+  },
+  {
+    "name": "gone-io/gone",
+    "description": "🚀 Gone - A Lightweight Dependency Injection Framework for Go | Tag-based Auto Injection | Supports Config Center/Lifecycle Management | Provides Rich Ecosystem Components and Scaffolding Tool",
+    "url": "https://github.com/gone-io/gone",
+    "language": "Go",
+    "stars": 130,
+    "updated_at": "2025-08-13T00:21:39Z"
+  },
+  {
+    "name": "mqyqingfeng/Blog",
+    "description": "冴羽写博客的地方，预计写四个系列：JavaScript深入系列、JavaScript专题系列、ES6系列、React系列。",
+    "url": "https://github.com/mqyqingfeng/Blog",
+    "language": null,
+    "stars": 31045,
+    "updated_at": "2025-09-01T01:41:22Z"
+  },
+  {
+    "name": "zthxxx/react-dev-inspector",
+    "description": "jump to local IDE code directly from browser React component by just a simple click",
+    "url": "https://github.com/zthxxx/react-dev-inspector",
+    "language": "TypeScript",
+    "stars": 1249,
+    "updated_at": "2025-09-01T09:16:24Z"
+  },
+  {
+    "name": "tzsk/vite-pretty-lint",
+    "description": "ESLint and Prettier for Vite Project",
+    "url": "https://github.com/tzsk/vite-pretty-lint",
+    "language": "JavaScript",
+    "stars": 59,
+    "updated_at": "2025-07-03T07:50:16Z"
+  },
+  {
+    "name": "umijs/fabric",
+    "description": "💪严格但是不严苛的编码规范",
+    "url": "https://github.com/umijs/fabric",
+    "language": "TypeScript",
+    "stars": 640,
+    "updated_at": "2025-07-25T12:13:47Z"
+  },
+  {
+    "name": "quasarframework/quasar",
+    "description": "Quasar Framework - Build high-performance VueJS user interfaces in record time",
+    "url": "https://github.com/quasarframework/quasar",
+    "language": "JavaScript",
+    "stars": 26836,
+    "updated_at": "2025-09-02T06:50:38Z"
+  },
+  {
+    "name": "fauxpilot/fauxpilot",
+    "description": "FauxPilot - an open-source alternative to GitHub Copilot server",
+    "url": "https://github.com/fauxpilot/fauxpilot",
+    "language": "Python",
+    "stars": 14741,
+    "updated_at": "2025-08-31T20:15:41Z"
+  },
+  {
+    "name": "pedrommcarrasco/Brooklyn",
+    "description": "🍎 Screensaver inspired by Apple's Event on October 30, 2018",
+    "url": "https://github.com/pedrommcarrasco/Brooklyn",
+    "language": "Swift",
+    "stars": 5613,
+    "updated_at": "2025-08-27T18:23:34Z"
+  },
+  {
+    "name": "vuejs/create-vue",
+    "description": "🛠️ The recommended way to start a Vite-powered Vue project",
+    "url": "https://github.com/vuejs/create-vue",
+    "language": "Vue",
+    "stars": 4176,
+    "updated_at": "2025-09-01T22:06:24Z"
+  },
+  {
+    "name": "appsmithorg/appsmith",
+    "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
+    "url": "https://github.com/appsmithorg/appsmith",
+    "language": "TypeScript",
+    "stars": 37835,
+    "updated_at": "2025-09-02T05:08:00Z"
+  },
+  {
+    "name": "gloriasoft/veaury",
+    "description": "Use React in Vue3 and Vue3 in React, And as perfect as possible!",
+    "url": "https://github.com/gloriasoft/veaury",
+    "language": "JavaScript",
+    "stars": 1574,
+    "updated_at": "2025-08-31T07:39:51Z"
+  },
+  {
+    "name": "akxcv/vuera",
+    "description": ":eyes: Vue in React, React in Vue. Seamless integration of the two. :dancers:",
+    "url": "https://github.com/akxcv/vuera",
+    "language": "JavaScript",
+    "stars": 4312,
+    "updated_at": "2025-08-27T07:14:35Z"
+  },
+  {
+    "name": "umijs/umi",
+    "description": "A framework in react community ✨",
+    "url": "https://github.com/umijs/umi",
+    "language": "TypeScript",
+    "stars": 15853,
+    "updated_at": "2025-09-02T03:48:00Z"
+  },
+  {
+    "name": "alibaba/designable",
+    "description": "🧩 Make everything designable 🧩 ",
+    "url": "https://github.com/alibaba/designable",
+    "language": "TypeScript",
+    "stars": 3436,
+    "updated_at": "2025-08-30T13:17:43Z"
+  },
+  {
+    "name": "Tencent/tmagic-editor",
+    "description": null,
+    "url": "https://github.com/Tencent/tmagic-editor",
+    "language": "TypeScript",
+    "stars": 4805,
+    "updated_at": "2025-09-01T09:38:45Z"
+  },
+  {
+    "name": "web-infra-dev/modern.js",
+    "description": "A progressive web framework based on React and Rsbuild.",
+    "url": "https://github.com/web-infra-dev/modern.js",
+    "language": "TypeScript",
+    "stars": 4835,
+    "updated_at": "2025-09-02T04:18:48Z"
+  },
+  {
+    "name": "alitajs/alita",
+    "description": "A React framework based on umi. ",
+    "url": "https://github.com/alitajs/alita",
+    "language": "JavaScript",
+    "stars": 815,
+    "updated_at": "2025-08-04T07:23:47Z"
+  },
+  {
+    "name": "Caldis/Mos",
+    "description": "一个用于在 macOS 上平滑你的鼠标滚动效果或单独设置滚动方向的小工具, 让你的滚轮爽如触控板  |  A lightweight tool used to smooth scrolling and set scroll direction independently for your mouse on macOS",
+    "url": "https://github.com/Caldis/Mos",
+    "language": "Swift",
+    "stars": 17370,
+    "updated_at": "2025-09-02T06:56:37Z"
+  },
+  {
+    "name": "sindresorhus/open",
+    "description": "Open stuff like URLs, files, executables. Cross-platform.",
+    "url": "https://github.com/sindresorhus/open",
+    "language": "JavaScript",
+    "stars": 3339,
+    "updated_at": "2025-09-02T06:56:00Z"
+  },
+  {
+    "name": "paularmstrong/react-component-benchmark",
+    "description": "A component to help benchmark React components and their trees.",
+    "url": "https://github.com/paularmstrong/react-component-benchmark",
+    "language": "TypeScript",
+    "stars": 381,
+    "updated_at": "2025-08-03T16:40:43Z"
+  },
+  {
+    "name": "alibaba/lowcode-engine",
+    "description": "An enterprise-class low-code technology stack with scale-out design / 一套面向扩展设计的企业级低代码技术体系",
+    "url": "https://github.com/alibaba/lowcode-engine",
+    "language": "TypeScript",
+    "stars": 15655,
+    "updated_at": "2025-09-02T01:58:24Z"
+  },
+  {
+    "name": "dutiyesh/chrome-extension-cli",
+    "description": "🚀 The CLI for your next Chrome Extension",
+    "url": "https://github.com/dutiyesh/chrome-extension-cli",
+    "language": "JavaScript",
+    "stars": 2448,
+    "updated_at": "2025-08-30T06:36:07Z"
+  },
+  {
+    "name": "stenciljs/core",
+    "description": "A toolchain for building scalable, enterprise-ready component systems on top of TypeScript and Web Component standards. Stencil components can be distributed natively to React, Angular, Vue, and traditional web developers from a single, framework-agnostic codebase.",
+    "url": "https://github.com/stenciljs/core",
+    "language": "TypeScript",
+    "stars": 12863,
+    "updated_at": "2025-09-01T15:35:15Z"
+  },
+  {
+    "name": "vitest-dev/vitest",
+    "description": "Next generation testing framework powered by Vite.",
+    "url": "https://github.com/vitest-dev/vitest",
+    "language": "TypeScript",
+    "stars": 14894,
+    "updated_at": "2025-09-02T01:44:31Z"
+  },
+  {
+    "name": "AutomaApp/automa",
+    "description": "A browser extension for automating your browser by connecting blocks",
+    "url": "https://github.com/AutomaApp/automa",
+    "language": "Vue",
+    "stars": 19887,
+    "updated_at": "2025-09-02T06:52:41Z"
+  },
+  {
+    "name": "microsoft/playwright",
+    "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
+    "url": "https://github.com/microsoft/playwright",
+    "language": "TypeScript",
+    "stars": 76616,
+    "updated_at": "2025-09-02T07:06:00Z"
+  },
+  {
+    "name": "absurdprofit/react-motion-router",
+    "description": "Declarative client-side routing library for React ⚛ with page transitions and animations out of the box. Under Development 🧪.",
+    "url": "https://github.com/absurdprofit/react-motion-router",
+    "language": "TypeScript",
+    "stars": 153,
+    "updated_at": "2025-03-30T07:56:38Z"
+  },
+  {
+    "name": "carltheperson/magic-typescript",
+    "description": "A cheat sheet of TypeScript’s most important/magic features",
+    "url": "https://github.com/carltheperson/magic-typescript",
+    "language": null,
+    "stars": 95,
+    "updated_at": "2025-08-17T13:13:12Z"
+  },
+  {
+    "name": "ts-essentials/ts-essentials",
+    "description": "All essential TypeScript types in one place 🤙",
+    "url": "https://github.com/ts-essentials/ts-essentials",
+    "language": "TypeScript",
+    "stars": 3975,
+    "updated_at": "2025-09-01T16:13:51Z"
+  },
+  {
+    "name": "itcharge/AlgoNote",
+    "description": "⛽️「算法通关手册」：超详细的「算法与数据结构」基础讲解教程，从零基础开始学习算法知识，850+ 道「LeetCode 题目」详细解析，200 道「大厂面试热门题目」。",
+    "url": "https://github.com/itcharge/AlgoNote",
+    "language": "Python",
+    "stars": 7235,
+    "updated_at": "2025-09-02T06:40:25Z"
+  },
+  {
+    "name": "nihgwu/react-runner",
+    "description": "Run your React code on the go",
+    "url": "https://github.com/nihgwu/react-runner",
+    "language": "TypeScript",
+    "stars": 514,
+    "updated_at": "2025-08-23T18:36:37Z"
+  },
+  {
+    "name": "parcel-bundler/parcel",
+    "description": "The zero configuration build tool for the web. 📦🚀",
+    "url": "https://github.com/parcel-bundler/parcel",
+    "language": "JavaScript",
+    "stars": 43941,
+    "updated_at": "2025-09-02T06:59:45Z"
+  },
+  {
+    "name": "welldone-software/why-did-you-render",
+    "description": "why-did-you-render by Welldone Software monkey patches React to notify you about potentially avoidable re-renders. (Works with React Native as well.)",
+    "url": "https://github.com/welldone-software/why-did-you-render",
+    "language": "JavaScript",
+    "stars": 12196,
+    "updated_at": "2025-09-02T04:23:36Z"
+  },
+  {
+    "name": "compulim/react-sanitized-html",
+    "description": "A React component that will sanitize user-inputted HTML code, using the popular sanitize-html package",
+    "url": "https://github.com/compulim/react-sanitized-html",
+    "language": "JavaScript",
+    "stars": 20,
+    "updated_at": "2024-05-02T10:46:02Z"
+  },
+  {
+    "name": "daybrush/infinite-viewer",
+    "description": "Infinite Viewer is Document Viewer Component with infinite scrolling.",
+    "url": "https://github.com/daybrush/infinite-viewer",
+    "language": "TypeScript",
+    "stars": 331,
+    "updated_at": "2025-08-30T16:02:14Z"
+  },
+  {
+    "name": "nrwl/nx",
+    "description": "Get to green PRs in half the time. Nx optimizes your builds, scales your CI, and fixes failed PRs. Built for developers and AI agents.",
+    "url": "https://github.com/nrwl/nx",
+    "language": "TypeScript",
+    "stars": 26876,
+    "updated_at": "2025-09-02T06:11:41Z"
+  },
+  {
+    "name": "FrontEndGitHub/FrontEndGitHub",
+    "description": ":octocat:GitHub最全的前端资源汇总仓库（包括前端学习、开发资源、数据结构与算法、开发工具、求职面试等）",
+    "url": "https://github.com/FrontEndGitHub/FrontEndGitHub",
+    "language": null,
+    "stars": 6395,
+    "updated_at": "2025-09-01T14:45:29Z"
+  },
+  {
+    "name": "sorrycc/example-webpack-mfsu",
+    "description": "Start the antd + framer-motion project without cache in one second.",
+    "url": "https://github.com/sorrycc/example-webpack-mfsu",
+    "language": "TypeScript",
+    "stars": 82,
+    "updated_at": "2024-02-21T01:19:27Z"
+  },
+  {
+    "name": "antfu/esno",
+    "description": "Alias to `tsx`",
+    "url": "https://github.com/antfu/esno",
+    "language": "TypeScript",
+    "stars": 1608,
+    "updated_at": "2025-08-27T13:21:57Z"
+  },
+  {
+    "name": "google/zx",
+    "description": "A tool for writing better scripts",
+    "url": "https://github.com/google/zx",
+    "language": "JavaScript",
+    "stars": 44567,
+    "updated_at": "2025-09-02T07:01:12Z"
+  },
+  {
+    "name": "liyupi/codefather",
+    "description": "程序员鱼皮的编程宝典。原创编程学习路线，包括经验分享、技术知识、学习资源、学习建议、项目教程、热门面试题、编程自学之路等，适用于所有学习编程 & 求职的同学。",
+    "url": "https://github.com/liyupi/codefather",
+    "language": "TypeScript",
+    "stars": 6186,
+    "updated_at": "2025-09-02T06:01:30Z"
+  },
+  {
+    "name": "vercel/swr",
+    "description": "React Hooks for Data Fetching",
+    "url": "https://github.com/vercel/swr",
+    "language": "TypeScript",
+    "stars": 31879,
+    "updated_at": "2025-09-02T05:24:20Z"
+  },
+  {
+    "name": "TheAlgorithms/JavaScript",
+    "description": "Algorithms and Data Structures implemented in JavaScript for beginners, following best practices.",
+    "url": "https://github.com/TheAlgorithms/JavaScript",
+    "language": "JavaScript",
+    "stars": 33572,
+    "updated_at": "2025-09-01T20:23:35Z"
+  },
+  {
+    "name": "daybrush/moveable",
+    "description": "Moveable! Draggable! Resizable! Scalable! Rotatable! Warpable! Pinchable! Groupable! Snappable!",
+    "url": "https://github.com/daybrush/moveable",
+    "language": "TypeScript",
+    "stars": 10511,
+    "updated_at": "2025-08-31T08:36:08Z"
+  },
+  {
+    "name": "7kms/react-illustration-series",
+    "description": "图解react源码, 用大量配图的方式, 致力于将react原理表述清楚.",
+    "url": "https://github.com/7kms/react-illustration-series",
+    "language": "TypeScript",
+    "stars": 7853,
+    "updated_at": "2025-09-01T02:54:39Z"
+  },
+  {
+    "name": "tailwindlabs/tailwindcss",
+    "description": "A utility-first CSS framework for rapid UI development.",
+    "url": "https://github.com/tailwindlabs/tailwindcss",
+    "language": "TypeScript",
+    "stars": 89897,
+    "updated_at": "2025-09-02T04:49:44Z"
+  },
+  {
+    "name": "zerosoul/rc-bullets",
+    "description": "🌈基于CSS3 Animation，使用React构建的弹幕组件",
+    "url": "https://github.com/zerosoul/rc-bullets",
+    "language": "JavaScript",
+    "stars": 593,
+    "updated_at": "2025-08-01T07:58:41Z"
+  },
+  {
+    "name": "turkyden/react-darkreader",
+    "description": "🌓 A React Hook for adding a dark / night mode to your site. ",
+    "url": "https://github.com/turkyden/react-darkreader",
+    "language": "TypeScript",
+    "stars": 280,
+    "updated_at": "2025-06-15T11:41:34Z"
+  },
+  {
+    "name": "niklasvh/html2canvas",
+    "description": "Screenshots with JavaScript",
+    "url": "https://github.com/niklasvh/html2canvas",
+    "language": "TypeScript",
+    "stars": 31507,
+    "updated_at": "2025-09-02T06:52:02Z"
+  },
+  {
+    "name": "sl1673495/leetcode-javascript",
+    "description": ":beers: 喝杯小酒，一起做题。前端攻城狮从零入门算法的宝藏题库，根据知名算法老师的经验总结了 100+ 道 LeetCode 力扣的经典题型 JavaScript 题解和思路。已按题目类型分 label，一起加油。",
+    "url": "https://github.com/sl1673495/leetcode-javascript",
+    "language": "JavaScript",
+    "stars": 2118,
+    "updated_at": "2025-08-31T11:22:13Z"
+  },
+  {
+    "name": "lanistor/react-keeper",
+    "description": "A routing library of React.",
+    "url": "https://github.com/lanistor/react-keeper",
+    "language": "JavaScript",
+    "stars": 805,
+    "updated_at": "2025-04-27T21:32:41Z"
+  },
+  {
+    "name": "CJY0208/react-router-cache-route",
+    "description": "Route with cache for react-router V5 like <keep-alive /> in Vue",
+    "url": "https://github.com/CJY0208/react-router-cache-route",
+    "language": "JavaScript",
+    "stars": 1176,
+    "updated_at": "2025-08-24T02:15:42Z"
+  },
+  {
+    "name": "alibaba/formily",
+    "description": "📱🚀 🧩 Cross Device & High Performance Normal Form/Dynamic(JSON Schema) Form/Form Builder -- Support React/React Native/Vue 2/Vue 3",
+    "url": "https://github.com/alibaba/formily",
+    "language": "TypeScript",
+    "stars": 12175,
+    "updated_at": "2025-09-01T12:23:23Z"
+  },
+  {
+    "name": "baidu/amis",
+    "description": "前端低代码框架，通过 JSON 配置就能生成各种页面。",
+    "url": "https://github.com/baidu/amis",
+    "language": "TypeScript",
+    "stars": 18516,
+    "updated_at": "2025-09-02T06:16:33Z"
+  },
+  {
+    "name": "fabricjs/fabric.js",
+    "description": "Javascript Canvas Library, SVG-to-Canvas (& canvas-to-SVG) Parser",
+    "url": "https://github.com/fabricjs/fabric.js",
+    "language": "TypeScript",
+    "stars": 30364,
+    "updated_at": "2025-09-02T01:52:54Z"
+  },
+  {
+    "name": "atlassian/react-beautiful-dnd",
+    "description": "Beautiful and accessible drag and drop for lists with React",
+    "url": "https://github.com/atlassian/react-beautiful-dnd",
+    "language": "JavaScript",
+    "stars": 34032,
+    "updated_at": "2025-09-02T05:00:03Z"
+  },
+  {
+    "name": "react-grid-layout/react-draggable",
+    "description": "React draggable component",
+    "url": "https://github.com/react-grid-layout/react-draggable",
+    "language": "JavaScript",
+    "stars": 9231,
+    "updated_at": "2025-09-01T09:02:36Z"
+  },
+  {
+    "name": "alibaba-fusion/next",
+    "description": "🦍 A configurable component library for web built on React. ",
+    "url": "https://github.com/alibaba-fusion/next",
+    "language": "TypeScript",
+    "stars": 4651,
+    "updated_at": "2025-09-02T03:49:28Z"
+  },
+  {
+    "name": "greyireland/algorithm-pattern",
+    "description": "算法模板，最科学的刷题方式，最快速的刷题路径，你值得拥有~",
+    "url": "https://github.com/greyireland/algorithm-pattern",
+    "language": "Go",
+    "stars": 15437,
+    "updated_at": "2025-09-02T06:09:18Z"
+  },
+  {
+    "name": "SortableJS/Sortable",
+    "description": "Reorderable drag-and-drop lists for modern browsers and touch devices. No jQuery or framework required.",
+    "url": "https://github.com/SortableJS/Sortable",
+    "language": "JavaScript",
+    "stars": 30704,
+    "updated_at": "2025-09-02T05:54:55Z"
+  },
+  {
+    "name": "handsontable/handsontable",
+    "description": "JavaScript Data Grid / Data Table with a Spreadsheet Look & Feel. Works with React, Angular, and Vue. Supported by the Handsontable team ⚡",
+    "url": "https://github.com/handsontable/handsontable",
+    "language": "JavaScript",
+    "stars": 21387,
+    "updated_at": "2025-09-02T06:33:19Z"
+  },
+  {
+    "name": "trekhleb/javascript-algorithms",
+    "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
+    "url": "https://github.com/trekhleb/javascript-algorithms",
+    "language": "JavaScript",
+    "stars": 193163,
+    "updated_at": "2025-09-02T06:41:06Z"
+  },
+  {
+    "name": "labuladong/fucking-algorithm",
+    "description": "刷算法全靠套路，认准 labuladong 就够了！English version supported! Crack LeetCode, not only how, but also why. ",
+    "url": "https://github.com/labuladong/fucking-algorithm",
+    "language": "Markdown",
+    "stars": 129182,
+    "updated_at": "2025-09-02T06:20:16Z"
+  },
+  {
+    "name": "MisterBooo/LeetCodeAnimation",
+    "description": "Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路）",
+    "url": "https://github.com/MisterBooo/LeetCodeAnimation",
+    "language": "Java",
+    "stars": 76435,
+    "updated_at": "2025-09-02T01:31:31Z"
+  },
+  {
+    "name": "hediet/vscode-debug-visualizer",
+    "description": "An extension for VS Code that visualizes data during debugging.",
+    "url": "https://github.com/hediet/vscode-debug-visualizer",
+    "language": "TypeScript",
+    "stars": 8108,
+    "updated_at": "2025-08-31T17:13:54Z"
+  },
+  {
+    "name": "xuanxuan321/ssgit",
+    "description": "make the work about changing branch easier",
+    "url": "https://github.com/xuanxuan321/ssgit",
+    "language": "JavaScript",
+    "stars": 3,
+    "updated_at": "2021-09-14T03:23:18Z"
+  },
+  {
+    "name": "Chalarangelo/30-seconds-of-code",
+    "description": "Coding articles to level up your development skills",
+    "url": "https://github.com/Chalarangelo/30-seconds-of-code",
+    "language": "JavaScript",
+    "stars": 125182,
+    "updated_at": "2025-09-02T02:43:01Z"
+  },
+  {
+    "name": "azl397985856/leetcode",
+    "description": "LeetCode Solutions: A Record of My Problem Solving Journey.( leetcode题解，记录自己的leetcode解题之路。)",
+    "url": "https://github.com/azl397985856/leetcode",
+    "language": "JavaScript",
+    "stars": 55600,
+    "updated_at": "2025-09-02T03:55:01Z"
+  },
+  {
+    "name": "websemantics/awesome-ant-design",
+    "description": "A curated list of Ant Design resources and related projects. The main idea is that everyone can contribute here, so we can have a central repository of informations about Ant Design that we keep up-to-date",
+    "url": "https://github.com/websemantics/awesome-ant-design",
+    "language": null,
+    "stars": 3248,
+    "updated_at": "2025-09-02T05:48:57Z"
+  },
+  {
+    "name": "yygmind/blog",
+    "description": "我是木易杨，公众号「高级前端进阶」作者，跟着我每周重点攻克一个前端面试重难点。接下来让我带你走进高级前端的世界，在进阶的路上，共勉！",
+    "url": "https://github.com/yygmind/blog",
+    "language": null,
+    "stars": 10621,
+    "updated_at": "2025-09-02T06:44:50Z"
+  }
+]

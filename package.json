@@ -1,0 +1,19 @@
+{
+  "name": "star",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "simple": "node get-stars.js --simple",
+    "readme": "node get-stars.js --readme",
+    "resume-simple": "node get-stars.js --simple --resume",
+    "resume-readme": "node get-stars.js --readme --resume"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "GitHub Stars 导出工具",
+  "dependencies": {
+    "axios": "^1.11.0"
+  }
+}
